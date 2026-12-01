@@ -484,6 +484,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 > E-Commerce platforms.
 
 - <img src="https://www.mercadolibre.com.ar/favicon.ico" height="14" alt="MercadoLibre Logo" /> [Mercado Libre](https://mcp.mercadolibre.com/) - Mercado Libre's official MCP server, offering tools to interact with our marketplace, simplifying tasks and product integration.
+- <img src="https://parseshelf.com/favicon.svg" height="14" alt="ParseShelf Logo" /> [ParseShelf](https://github.com/offx366/parseshelf-mcp) - Free remote Streamable HTTP MCP server (`https://parseshelf.com/mcp`, no auth) with 7 read-only tools for 200 Amazon US Best Sellers lists, empirical BSR sales estimates, 2026 FBA profit math, verified 14-day AI shopping demand, and Pre-Breakout AI Radar.
 - <img src="https://shopsavvy.com/favicon.ico" height="14" alt="ShopSavvy Logo" /> **[ShopSavvy](https://github.com/shopsavvy/shopsavvy-mcp-server)**<sup><sup>⭐</sup></sup> - Complete product and pricing data solution for AI assistants. Search for products by barcode/ASIN/URL, access detailed product metadata, access comprehensive pricing data from thousands of retailers, view and track price history, and more. Published as `@shopsavvy/mcp-server`.
 
 <br />
